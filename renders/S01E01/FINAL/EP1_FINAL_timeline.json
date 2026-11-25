@@ -1,0 +1,1644 @@
+{
+ "total": 499.76,
+ "segments": [
+  {
+   "type": "scene",
+   "scene": 1,
+   "start": 0.0,
+   "dur": 34.28
+  },
+  {
+   "type": "title",
+   "scene": null,
+   "start": 34.28,
+   "dur": 3.8
+  },
+  {
+   "type": "card",
+   "scene": null,
+   "start": 38.08,
+   "dur": 3.8
+  },
+  {
+   "type": "scene",
+   "scene": 2,
+   "start": 41.88,
+   "dur": 34.4
+  },
+  {
+   "type": "card",
+   "scene": null,
+   "start": 76.28,
+   "dur": 3.8
+  },
+  {
+   "type": "scene",
+   "scene": 3,
+   "start": 80.08,
+   "dur": 28.36
+  },
+  {
+   "type": "scene",
+   "scene": 4,
+   "start": 107.64,
+   "dur": 46.88
+  },
+  {
+   "type": "card",
+   "scene": null,
+   "start": 154.52,
+   "dur": 3.8
+  },
+  {
+   "type": "scene",
+   "scene": 5,
+   "start": 158.32,
+   "dur": 65.96
+  },
+  {
+   "type": "scene",
+   "scene": 7,
+   "start": 223.48,
+   "dur": 23.52
+  },
+  {
+   "type": "card",
+   "scene": null,
+   "start": 247.0,
+   "dur": 3.8
+  },
+  {
+   "type": "scene",
+   "scene": 8,
+   "start": 250.8,
+   "dur": 66.44
+  },
+  {
+   "type": "card",
+   "scene": null,
+   "start": 317.24,
+   "dur": 3.8
+  },
+  {
+   "type": "scene",
+   "scene": 9,
+   "start": 321.04,
+   "dur": 37.04
+  },
+  {
+   "type": "scene",
+   "scene": 10,
+   "start": 357.28,
+   "dur": 135.52
+  },
+  {
+   "type": "scene",
+   "scene": 12,
+   "start": 492.0,
+   "dur": 7.76
+  }
+ ],
+ "clips": [
+  {
+   "key": "01_1X2",
+   "shot": "1X2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\01_1X2_NEW_NO_SPEECH.mp4",
+   "scene": 1,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 0.0,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.6,
+   "tail": 0.0,
+   "pic_len": 6.64,
+   "A": 0.0
+  },
+  {
+   "key": "02_1A",
+   "shot": "1A",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\02_1A_NO_SPEECH.mp4",
+   "scene": 1,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 6.64,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 6.64
+  },
+  {
+   "key": "03_1C",
+   "shot": "1C",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\03_1C_NO_SPEECH.mp4",
+   "scene": 1,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 14.56,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.4,
+   "A": 14.56
+  },
+  {
+   "key": "04_1E",
+   "shot": "1E",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\04_1E_NEW_HINDI.mp4",
+   "scene": 1,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.0,
+     0.74
+    ],
+    [
+     1.4,
+     2.16
+    ],
+    [
+     2.92,
+     3.82
+    ],
+    [
+     5.3,
+     8.02
+    ]
+   ],
+   "P": 21.96,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 6.6,
+   "tail": 0.0,
+   "pic_len": 6.36,
+   "A": 21.68
+  },
+  {
+   "key": "05_1F",
+   "shot": "1F",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\05_1F_NO_SPEECH.mp4",
+   "scene": 1,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 28.32,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 5.6,
+   "tail": 0.3,
+   "pic_len": 5.96,
+   "A": 28.32
+  },
+  {
+   "key": "06_CARD_7YRS",
+   "shot": "CARD_7YRS",
+   "card": true,
+   "P": 38.08,
+   "pic_len": 3.8
+  },
+  {
+   "key": "07_2D",
+   "shot": "2D",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\07_2D_HINDI_FLAG.mp4",
+   "scene": 2,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.08,
+     4.86
+    ]
+   ],
+   "P": 41.88,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 6.6,
+   "tail": 0.0,
+   "pic_len": 6.96,
+   "A": 42.18
+  },
+  {
+   "key": "08_2E1",
+   "shot": "2E1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\08_2E1_HINDI_OK.mp4",
+   "scene": 2,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.36,
+     0.94
+    ],
+    [
+     3.98,
+     4.96
+    ]
+   ],
+   "P": 48.84,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 6.6,
+   "tail": 0.0,
+   "pic_len": 6.36,
+   "A": 48.56
+  },
+  {
+   "key": "09_2E2",
+   "shot": "2E2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\09_2E2_HINDI_FLAG.mp4",
+   "scene": 2,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.46,
+     0.92
+    ],
+    [
+     3.56,
+     5.1
+    ]
+   ],
+   "P": 55.2,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.9,
+   "tail": 0.0,
+   "pic_len": 6.92,
+   "A": 55.2
+  },
+  {
+   "key": "10_2F",
+   "shot": "2F",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\10_2F_HINDI_OK.mp4",
+   "scene": 2,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.08,
+     6.5
+    ]
+   ],
+   "P": 62.12,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.9,
+   "tail": 0.0,
+   "pic_len": 7.64,
+   "A": 61.84
+  },
+  {
+   "key": "11_2G",
+   "shot": "2G",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\11_2G_HINDI_OK.mp4",
+   "scene": 2,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     2.68,
+     3.98
+    ]
+   ],
+   "P": 69.76,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.2,
+   "tail": 0.3,
+   "pic_len": 6.52,
+   "A": 69.76
+  },
+  {
+   "key": "12_CARD_4YRS",
+   "shot": "CARD_4YRS",
+   "card": true,
+   "P": 76.28,
+   "pic_len": 3.8
+  },
+  {
+   "key": "13_3A2",
+   "shot": "3A2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\13_3A2_HINDI_OK.mp4",
+   "scene": 3,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.1,
+     2.22
+    ]
+   ],
+   "P": 80.08,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.2,
+   "tail": 0.0,
+   "pic_len": 7.52,
+   "A": 80.38
+  },
+  {
+   "key": "14_3B",
+   "shot": "3B",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\14_3B_NO_SPEECH.mp4",
+   "scene": 3,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 87.6,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.0,
+   "tail": 0.0,
+   "pic_len": 7.0,
+   "A": 87.6
+  },
+  {
+   "key": "15_3D",
+   "shot": "3D",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\15_3D_NEW_NO_SPEECH.mp4",
+   "scene": 3,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 94.6,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.5,
+   "tail": 0.0,
+   "pic_len": 6.52,
+   "A": 94.6
+  },
+  {
+   "key": "16_3F",
+   "shot": "3F",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\16_3F_NO_SPEECH.mp4",
+   "scene": 3,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 101.12,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.0,
+   "tail": 0.3,
+   "pic_len": 7.32,
+   "A": 101.12
+  },
+  {
+   "key": "17_4A",
+   "shot": "4A",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\17_4A_NEW_HINDI.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.4,
+     1.52
+    ],
+    [
+     3.62,
+     4.64
+    ]
+   ],
+   "P": 107.64,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 6.4,
+   "tail": 0.0,
+   "pic_len": 6.72,
+   "A": 107.94
+  },
+  {
+   "key": "18_4B",
+   "shot": "4B",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\18_4B_HINDI_FLAG.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.08,
+     3.14
+    ]
+   ],
+   "P": 114.36,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 5.6,
+   "tail": 0.0,
+   "pic_len": 5.36,
+   "A": 114.08
+  },
+  {
+   "key": "19_4C",
+   "shot": "4C",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\19_4C_NO_SPEECH.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 119.72,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.4,
+   "A": 119.72
+  },
+  {
+   "key": "20_PK2",
+   "shot": "PK2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\20_PK2_NEW_NO_SPEECH.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 127.12,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.4,
+   "A": 127.12
+  },
+  {
+   "key": "21_4D",
+   "shot": "4D",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\21_4D_NO_SPEECH.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 134.52,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.6,
+   "tail": 0.0,
+   "pic_len": 6.64,
+   "A": 134.52
+  },
+  {
+   "key": "22_4F1",
+   "shot": "4F1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\22_4F1_NEW_HINDI.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.98,
+     1.98
+    ]
+   ],
+   "P": 141.16,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 5.4,
+   "tail": 0.0,
+   "pic_len": 5.4,
+   "A": 141.16
+  },
+  {
+   "key": "23_4G",
+   "shot": "4G",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\23_4G_NEW_HINDI.mp4",
+   "scene": 4,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.02,
+     1.38
+    ],
+    [
+     2.26,
+     3.82
+    ]
+   ],
+   "P": 146.56,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.9,
+   "tail": 0.3,
+   "pic_len": 7.96,
+   "A": 146.28
+  },
+  {
+   "key": "24_CARD_4AGO",
+   "shot": "CARD_4AGO",
+   "card": true,
+   "P": 154.52,
+   "pic_len": 3.8
+  },
+  {
+   "key": "25_5A3",
+   "shot": "5A3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\25_5A3_NEW_NO_SPEECH.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 158.32,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 8.24,
+   "A": 158.62
+  },
+  {
+   "key": "26_PK3",
+   "shot": "PK3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\26_PK3_NEW_NO_SPEECH.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 166.56,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.4,
+   "A": 166.56
+  },
+  {
+   "key": "27_5B1",
+   "shot": "5B1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\27_5B1_HINDI_OK.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.12,
+     0.88
+    ],
+    [
+     1.98,
+     3.26
+    ],
+    [
+     4.28,
+     5.02
+    ]
+   ],
+   "P": 173.96,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.0,
+   "tail": 0.0,
+   "pic_len": 6.76,
+   "A": 173.68
+  },
+  {
+   "key": "28_5C2",
+   "shot": "5C2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\28_5C2_HINDI_OK.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.72,
+     1.36
+    ],
+    [
+     2.1,
+     4.34
+    ],
+    [
+     7.46,
+     7.98
+    ]
+   ],
+   "P": 180.72,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.9,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 180.72
+  },
+  {
+   "key": "29_5C3",
+   "shot": "5C3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\29_5C3_NEW_HINDI.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.36,
+     2.04
+    ],
+    [
+     2.88,
+     4.72
+    ],
+    [
+     6.78,
+     7.36
+    ]
+   ],
+   "P": 188.64,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.6,
+   "tail": 0.0,
+   "pic_len": 7.36,
+   "A": 188.36
+  },
+  {
+   "key": "30_5F",
+   "shot": "5F",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\30_5F_NEW_HINDI.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.08,
+     0.58
+    ],
+    [
+     1.76,
+     3.64
+    ]
+   ],
+   "P": 196.0,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 6.4,
+   "tail": 0.0,
+   "pic_len": 6.12,
+   "A": 195.72
+  },
+  {
+   "key": "31_5G2",
+   "shot": "5G2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\31_5G2_NEW_HINDI.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.2,
+     0.56
+    ],
+    [
+     1.18,
+     1.56
+    ],
+    [
+     2.84,
+     4.92
+    ],
+    [
+     5.92,
+     6.4
+    ]
+   ],
+   "P": 202.12,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.7,
+   "tail": 0.0,
+   "pic_len": 7.48,
+   "A": 201.84
+  },
+  {
+   "key": "32_5I1",
+   "shot": "5I1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\32_5I1_NEW_HINDI.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.6,
+     0.88
+    ],
+    [
+     2.88,
+     3.26
+    ],
+    [
+     4.62,
+     5.08
+    ],
+    [
+     6.04,
+     7.12
+    ]
+   ],
+   "P": 209.6,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.7,
+   "tail": 0.0,
+   "pic_len": 7.72,
+   "A": 209.6
+  },
+  {
+   "key": "33_5I3",
+   "shot": "5I3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\33_5I3_NEW_HINDI.mp4",
+   "scene": 5,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.74,
+     1.6
+    ],
+    [
+     3.08,
+     3.38
+    ]
+   ],
+   "P": 217.32,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 6.6,
+   "tail": 0.3,
+   "pic_len": 6.96,
+   "A": 217.32
+  },
+  {
+   "key": "34_7C",
+   "shot": "7C",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\34_7C_NEW_HINDI.mp4",
+   "scene": 7,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.12,
+     0.66
+    ],
+    [
+     1.2,
+     2.42
+    ],
+    [
+     4.08,
+     4.64
+    ],
+    [
+     5.88,
+     6.18
+    ]
+   ],
+   "P": 223.48,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.7,
+   "tail": 0.0,
+   "pic_len": 8.04,
+   "A": 223.78
+  },
+  {
+   "key": "35_7C0",
+   "shot": "7C0",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\35_7C0_NEW_NO_SPEECH.mp4",
+   "scene": 7,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 231.52,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 1.87,
+   "tail": 0.0,
+   "pic_len": 1.88,
+   "A": 231.52
+  },
+  {
+   "key": "36_7E1",
+   "shot": "7E1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\36_7E1_NEW_HINDI.mp4",
+   "scene": 7,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     3.2,
+     3.46
+    ]
+   ],
+   "P": 233.4,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 5.62,
+   "tail": 0.0,
+   "pic_len": 5.64,
+   "A": 233.4
+  },
+  {
+   "key": "37_7E2",
+   "shot": "7E2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\37_7E2_NEW_HINDI.mp4",
+   "scene": 7,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.04,
+     2.92
+    ],
+    [
+     3.64,
+     4.02
+    ],
+    [
+     5.24,
+     7.46
+    ]
+   ],
+   "P": 239.04,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.93,
+   "tail": 0.3,
+   "pic_len": 7.96,
+   "A": 238.76
+  },
+  {
+   "key": "38_CARD_WEEKS",
+   "shot": "CARD_WEEKS",
+   "card": true,
+   "P": 247.0,
+   "pic_len": 3.8
+  },
+  {
+   "key": "39_8A",
+   "shot": "8A",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\39_8A_NEW_NO_SPEECH.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 250.8,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.5,
+   "tail": 0.0,
+   "pic_len": 7.84,
+   "A": 251.1
+  },
+  {
+   "key": "40_PK4R",
+   "shot": "PK4R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\40_PK4R_NEW_NO_SPEECH.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 258.64,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 3.0,
+   "tail": 0.0,
+   "pic_len": 3.0,
+   "A": 258.64
+  },
+  {
+   "key": "41_8C1R",
+   "shot": "8C1R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\41_8C1R_NEW_HINDI.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.06,
+     2.4
+    ],
+    [
+     3.54,
+     4.08
+    ],
+    [
+     6.12,
+     7.02
+    ]
+   ],
+   "P": 261.64,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.64,
+   "A": 261.36
+  },
+  {
+   "key": "42_8C2",
+   "shot": "8C2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\42_8C2_NEW_NO_SPEECH.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 269.28,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 4.5,
+   "tail": 0.0,
+   "pic_len": 4.52,
+   "A": 269.28
+  },
+  {
+   "key": "43_8E",
+   "shot": "8E",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\43_8E_HINDI_OK.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.88,
+     2.88
+    ]
+   ],
+   "P": 273.8,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 3.7,
+   "tail": 0.0,
+   "pic_len": 3.72,
+   "A": 273.8
+  },
+  {
+   "key": "44_8F3",
+   "shot": "8F3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\44_8F3_HINDI_FLAG.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.16,
+     0.92
+    ],
+    [
+     2.68,
+     4.2
+    ],
+    [
+     5.2,
+     6.38
+    ]
+   ],
+   "P": 277.52,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.7,
+   "tail": 0.0,
+   "pic_len": 7.48,
+   "A": 277.24
+  },
+  {
+   "key": "45_8H1",
+   "shot": "8H1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\45_8H1_NEW_NO_SPEECH.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 285.0,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 5.0,
+   "tail": 0.0,
+   "pic_len": 5.0,
+   "A": 285.0
+  },
+  {
+   "key": "46_8H2",
+   "shot": "8H2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\46_8H2_NEW_HINDI.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.0,
+     0.48
+    ],
+    [
+     1.02,
+     1.96
+    ],
+    [
+     4.86,
+     6.26
+    ]
+   ],
+   "P": 290.0,
+   "lead": 0.0,
+   "pic_in": 2.75,
+   "out": 6.5,
+   "tail": 0.0,
+   "pic_len": 3.76,
+   "A": 287.25
+  },
+  {
+   "key": "47_8H3",
+   "shot": "8H3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\47_8H3_NEW_NO_SPEECH.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 293.76,
+   "lead": 0.0,
+   "pic_in": 0.5,
+   "out": 3.8,
+   "tail": 0.0,
+   "pic_len": 3.32,
+   "A": 293.26
+  },
+  {
+   "key": "48_8J2",
+   "shot": "8J2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\48_8J2_NEW_HINDI.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.08,
+     0.76
+    ],
+    [
+     1.64,
+     2.42
+    ],
+    [
+     4.02,
+     4.94
+    ]
+   ],
+   "P": 297.08,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 5.6,
+   "tail": 0.0,
+   "pic_len": 5.36,
+   "A": 296.8
+  },
+  {
+   "key": "49_8K1R2",
+   "shot": "8K1R2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\49_8K1R2_NEW_HINDI.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.72,
+     1.18
+    ],
+    [
+     3.1,
+     3.58
+    ],
+    [
+     5.66,
+     7.4
+    ]
+   ],
+   "P": 302.44,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 302.44
+  },
+  {
+   "key": "50_8L",
+   "shot": "8L",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\50_8L_NEW_HINDI.mp4",
+   "scene": 8,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.2,
+     1.34
+    ],
+    [
+     2.26,
+     2.7
+    ]
+   ],
+   "P": 310.36,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 6.8,
+   "tail": 0.3,
+   "pic_len": 6.88,
+   "A": 310.08
+  },
+  {
+   "key": "51_CARD_MORNING",
+   "shot": "CARD_MORNING",
+   "card": true,
+   "P": 317.24,
+   "pic_len": 3.8
+  },
+  {
+   "key": "52_PK5",
+   "shot": "PK5",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\52_PK5_NEW_NO_SPEECH.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 321.04,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.72,
+   "A": 321.34
+  },
+  {
+   "key": "53_9A",
+   "shot": "9A",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\53_9A_HINDI_FLAG.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.04,
+     1.1
+    ],
+    [
+     1.62,
+     3.46
+    ],
+    [
+     4.34,
+     4.68
+    ],
+    [
+     5.24,
+     7.78
+    ]
+   ],
+   "P": 328.76,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.64,
+   "A": 328.48
+  },
+  {
+   "key": "54_9C1",
+   "shot": "9C1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\54_9C1_NEW_HINDI.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.06,
+     2.48
+    ],
+    [
+     3.22,
+     4.7
+    ]
+   ],
+   "P": 336.4,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 4.95,
+   "tail": 0.0,
+   "pic_len": 4.72,
+   "A": 336.12
+  },
+  {
+   "key": "55_9C2",
+   "shot": "9C2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\55_9C2_NEW_HINDI.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     1.36,
+     1.7
+    ],
+    [
+     2.44,
+     4.1
+    ],
+    [
+     5.34,
+     8.02
+    ]
+   ],
+   "P": 341.12,
+   "lead": 0.0,
+   "pic_in": 0.9,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.0,
+   "A": 340.22
+  },
+  {
+   "key": "56_9C3",
+   "shot": "9C3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\56_9C3_NEW_HINDI.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     1.14,
+     1.64
+    ]
+   ],
+   "P": 348.12,
+   "lead": 0.0,
+   "pic_in": 0.75,
+   "out": 1.93,
+   "tail": 0.0,
+   "pic_len": 1.16,
+   "A": 347.37
+  },
+  {
+   "key": "57_9C4",
+   "shot": "9C4",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\57_9C4_NEW_HINDI.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.04,
+     0.7
+    ],
+    [
+     1.76,
+     3.12
+    ],
+    [
+     4.6,
+     6.36
+    ]
+   ],
+   "P": 349.28,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 6.9,
+   "tail": 0.0,
+   "pic_len": 6.64,
+   "A": 349.0
+  },
+  {
+   "key": "58_9C5a",
+   "shot": "9C5a",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\58_9C5a_NEW_NO_SPEECH.mp4",
+   "scene": 9,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 355.92,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 1.83,
+   "tail": 0.3,
+   "pic_len": 2.16,
+   "A": 355.92
+  },
+  {
+   "key": "59_PK6",
+   "shot": "PK6",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\59_PK6_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 357.28,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.0,
+   "pic_len": 7.72,
+   "A": 357.58
+  },
+  {
+   "key": "60_PK7",
+   "shot": "PK7",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\60_PK7_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 365.0,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 365.0
+  },
+  {
+   "key": "61_10S1",
+   "shot": "10S1",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\61_10S1_NEW_HINDI.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.44,
+     0.98
+    ],
+    [
+     1.88,
+     3.68
+    ],
+    [
+     4.5,
+     5.6
+    ],
+    [
+     6.42,
+     7.04
+    ]
+   ],
+   "P": 372.92,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 372.92
+  },
+  {
+   "key": "62_10U1R",
+   "shot": "10U1R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\62_10U1R_NEW_HINDI.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.92,
+     2.36
+    ],
+    [
+     4.18,
+     4.78
+    ],
+    [
+     6.56,
+     7.12
+    ]
+   ],
+   "P": 380.84,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 3.9,
+   "tail": 0.0,
+   "pic_len": 3.92,
+   "A": 380.84
+  },
+  {
+   "key": "63_10U2R",
+   "shot": "10U2R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\63_10U2R_NEW_HINDI.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.6,
+     2.44
+    ],
+    [
+     3.14,
+     5.76
+    ],
+    [
+     6.54,
+     7.04
+    ]
+   ],
+   "P": 384.76,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 4.2,
+   "tail": 0.0,
+   "pic_len": 4.2,
+   "A": 384.76
+  },
+  {
+   "key": "64_10U3Z",
+   "shot": "10U3Z",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\64_10U3Z_NEW_HINDI.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     0.1,
+     4.6
+    ]
+   ],
+   "P": 388.96,
+   "lead": 0.0,
+   "pic_in": 0.28,
+   "out": 5.3,
+   "tail": 0.0,
+   "pic_len": 5.04,
+   "A": 388.68
+  },
+  {
+   "key": "65_10SA2",
+   "shot": "10SA2",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\65_10SA2_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 394.0,
+   "lead": 0.0,
+   "pic_in": 3.0,
+   "out": 4.4,
+   "tail": 0.0,
+   "pic_len": 1.4,
+   "A": 391.0
+  },
+  {
+   "key": "66_10SB3",
+   "shot": "10SB3",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\66_10SB3_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 395.4,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 3.8,
+   "tail": 0.0,
+   "pic_len": 3.84,
+   "A": 395.4
+  },
+  {
+   "key": "67_10S4R",
+   "shot": "10S4R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\67_10S4R_NEW_HINDI.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": true,
+   "speech_win": [
+    [
+     1.06,
+     3.44
+    ],
+    [
+     6.1,
+     7.7
+    ]
+   ],
+   "P": 399.24,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 7.93,
+   "tail": 0.0,
+   "pic_len": 7.92,
+   "A": 399.24
+  },
+  {
+   "key": "68_SAD11",
+   "shot": "SAD11",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\68_SAD11_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 407.16,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 11.7,
+   "tail": 0.0,
+   "pic_len": 11.72,
+   "A": 407.16
+  },
+  {
+   "key": "69_SAD6",
+   "shot": "SAD6",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\69_SAD6_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 418.88,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 15.7,
+   "tail": 0.0,
+   "pic_len": 15.72,
+   "A": 418.88
+  },
+  {
+   "key": "70_SAD10",
+   "shot": "SAD10",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\70_SAD10_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 434.6,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 15.7,
+   "tail": 0.0,
+   "pic_len": 15.72,
+   "A": 434.6
+  },
+  {
+   "key": "71_SAD7R",
+   "shot": "SAD7R",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\71_SAD7R_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 450.32,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 11.7,
+   "tail": 0.0,
+   "pic_len": 11.72,
+   "A": 450.32
+  },
+  {
+   "key": "72_SAD8",
+   "shot": "SAD8",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\72_SAD8_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 462.04,
+   "lead": 0.0,
+   "pic_in": 1.0,
+   "out": 15.7,
+   "tail": 0.0,
+   "pic_len": 14.72,
+   "A": 461.04
+  },
+  {
+   "key": "73_SAD9",
+   "shot": "SAD9",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\73_SAD9_NEW_NO_SPEECH.mp4",
+   "scene": 10,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 476.76,
+   "lead": 0.0,
+   "pic_in": 0.0,
+   "out": 15.7,
+   "tail": 0.3,
+   "pic_len": 16.04,
+   "A": 476.76
+  },
+  {
+   "key": "74_12B",
+   "shot": "12B",
+   "file": "D:\\Subhan The Ghost Returns\\SUBHAN_CLAUDE_CODE_STARTER\\renders\\S01E01\\FINAL_FOR_REVIEW\\74_12B_NEW_NO_SPEECH.mp4",
+   "scene": 12,
+   "card": false,
+   "speech": false,
+   "speech_win": [],
+   "P": 492.0,
+   "lead": 0.3,
+   "pic_in": 0.0,
+   "out": 7.4,
+   "tail": 0.3,
+   "pic_len": 7.76,
+   "A": 492.3
+  }
+ ]
+}

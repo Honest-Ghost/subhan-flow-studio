@@ -1,0 +1,3 @@
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v8/v_75_11A.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v8/v_76_11B.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v8/v_77_11C.mp4'

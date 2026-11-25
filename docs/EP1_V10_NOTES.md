@@ -1,0 +1,7 @@
+# EP1_v10 notes (2026-11-25)
+EP1_v10.mp4: 549.0 s (9.15 min), -16.0 LUFS, -1.5 dBFS. v9 and earlier kept.
+- New breakup exchange (user-instructed, logged): PK6 Subhan waits -> PK7 Samreen arrives -> 10S1 Samreen "सुभान, मैं रेहान से शादी कर रही हूँ। तुम मुझे भूल जाओ।" -> 10S2 Subhan, shock then rage "अरे, ऐसे कैसे... मां की चू... उसकी साले की!" -> 10S3 Samreen "चुप!" + one clean slap (his head snaps, he holds his cheek) -> 10S4 she sets the ring on the bench between the untouched teas and walks away saying "हो सके तो भूल जाना मुझे, सुभान।" -> 10I ring in the gravel -> song -> walks. Whisper-hi: 10S1, 10S2, 10S4 exact; 10S3 "चुप!" Flow did not block the abusive line. No re-rolls, nothing failed.
+- Song: Kahani Suno 2.0 cover from 0:19 of the file, entering at 7:04.2 as she leaves (end of 10S4) to 8:38.4 (end of the walks); 1.8 s fade-in, 4 s fade-out; swappable stem stems_v10/song_kahani.wav.
+- Date cards from the confirmed present, NOVEMBER 2026: AUGUST 2019 (lab, about 7 years earlier), AUGUST 2020 (college), NOVEMBER 2022 (Noor Gali, 4 years earlier), DECEMBER 2022 (the old "a few weeks later"); TODAY / आज / آج + NOVEMBER 2026 corner tag at the start and at the CCTV scene. Story file and changelog updated.
+- Credits: 40 (4 clips x 10). B balance 57 -> 17.
+- Flags: in 10S3 the two stand a little awkwardly after the slap (clip trimmed to 6.5 s); 10S4 shows only her walking away, the ring is placed by hand and is tiny on screen; the old v9 clips (10D3R, 10R1, 10ER, 10R2, 10GR, 10R3) are kept as files.

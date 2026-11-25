@@ -1,0 +1,197 @@
+diff --git a/src/flow.ts b/src/flow.ts
+index 1a8d4ac..fd84f33 100644
+--- a/src/flow.ts
++++ b/src/flow.ts
+@@ -369,14 +369,36 @@ async function applySettings(page: Page, job: Job): Promise<number> {
+   const model = s.type === "image" && LEGACY_IMAGE_MODEL.test(s.model ?? "") ? LATEST_IMAGE_MODEL : s.model;
+   if (model) await pickModel(page, model);
+   if (s.type === "video" && s.resolution) await pickRadio(page, new RegExp(`^${s.resolution}`));
+-  if (s.type === "video" && s.duration) await pickRadio(page, `${s.duration}s`);
+-  await pickRadio(page, `x${s.variants ?? 1}`);
++  if (s.type === "video" && s.duration) {
++    const durRadio = page.getByRole("radio", { name: new RegExp(`^${s.duration}\\s*(s|sec)`, "i") }).first();
++    if (await durRadio.isVisible().catch(() => false)) {
++      if (!(await durRadio.isChecked())) {
++        await durRadio.click();
++        await pause(page, 500);
++      }
++    }
++  }
++  const variantRadio = page.getByRole("radio", { name: `x${s.variants ?? 1}`, exact: true }).first();
++  if (await variantRadio.isVisible().catch(() => false)) {
++    if (!(await variantRadio.isChecked())) {
++      await variantRadio.click();
++      await pause(page, 500);
++    }
++  }
+   await pause(page, 600);
+-  const costText = await page.getByRole("link", { name: /credits?$/ }).innerText();
+-  const cost = Number(costText.match(/\d+/)?.[0] ?? NaN);
++  if (s.type === "image") {
++    await page.keyboard.press("Escape");
++    await pause(page, 400);
++    return 0;
++  }
++  const costEl = page.locator(':has-text("credits")').filter({ hasText: /\d+\s+credits?/i }).last();
++  let cost = 0;
++  if (await costEl.waitFor({ state: "visible", timeout: 2000 }).then(() => true, () => false)) {
++    const costText = await costEl.innerText();
++    cost = Number(costText.match(/(\d+)\s+credits?/i)?.[1] ?? 0);
++  }
+   await page.keyboard.press("Escape");
+   await pause(page, 400);
+-  if (Number.isNaN(cost)) throw new Error(`Could not read the credit cost from Flow ("${costText}").`);
+   return cost;
+ }
+ 
+@@ -775,7 +797,7 @@ export async function runGeneration(job: Job): Promise<string[]> {
+   const s = job.params;
+ 
+   await ensureProjectGrid(page);
+-  const agent = page.getByRole("button", { name: "Agent", exact: true });
++  const agent = page.getByRole("button", { name: /^(Flow )?Agent$/i });
+   if ((await agent.getAttribute("aria-pressed")) === "true") await agent.click();
+   const clear = page.getByRole("button", { name: "Clear prompt" });
+   if (await clear.isVisible().catch(() => false)) await clear.click();
+@@ -1309,7 +1331,7 @@ export async function runEdit(job: Job): Promise<string[]> {
+ // mode on then breaks the NEXT job, which expects the plain composer - a free character build failed that way. So this
+ // confirms the toggle actually landed rather than assuming the click worked.
+ async function setAgentMode(page: Page, on: boolean): Promise<void> {
+-  const agent = page.getByRole("button", { name: "Agent", exact: true });
++  const agent = page.getByRole("button", { name: /^(Flow )?Agent$/i });
+   // Playwright says why a click did not land ("<div ...> intercepts pointer events", "element is not visible"); keep
+   // that, so a failure names what was in the way instead of guessing.
+   let why = "";
+diff --git a/studio/index.html b/studio/index.html
+index 4471020..7887652 100644
+--- a/studio/index.html
++++ b/studio/index.html
+@@ -3,7 +3,7 @@
+ <head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+-<title>Flow Studio</title>
++<title>Flow Studio - SUBHAN: THE GHOST RETURNS</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+@@ -221,7 +221,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Frames <small>free</small></h2>
+         <p class="lede">Still images: storyboard frames, or the first and last frame of a clip. Turn on <b>Match previous frame</b> so each frame inherits the one before it — that is what keeps a character identical across a set.</p>
+         <div class="card">
+-          <label class="f">Project folder</label><input type="text" id="f_project" placeholder="MyFilm">
++          <label class="f">Project folder</label><input type="text" id="f_project" placeholder="S01E01_ep1">
+           <div class="grid2">
+             <div><label class="f">Frame</label><div class="seg" data-seg="f_aspect"></div></div>
+             <div><label class="f">Takes per frame</label><div class="seg" data-seg="f_variants"></div></div>
+@@ -245,7 +245,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Shots</h2>
+         <p class="lede">Video clips. Give a shot a first and last frame and Flow animates between them; chain a shot onto the one before it for a continuous move. Flow charges by length — the estimate is live at the bottom.</p>
+         <div class="card">
+-          <label class="f">Project folder</label><input type="text" id="s_project" placeholder="MyFilm">
++          <label class="f">Project folder</label><input type="text" id="s_project" placeholder="S01E01_ep1">
+           <label class="f">Model</label><select id="s_model"></select>
+           <div class="grid2">
+             <div><label class="f">Frame</label><div class="seg" data-seg="s_aspect"></div></div>
+@@ -267,7 +267,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2 style="margin-top:18px">Carry on from a clip you already made</h2>
+         <p class="lede">Picks up on the real last frame of a finished clip, so the two play as one unbroken take with no visible cut. Flow makes you choose one of two things: an <b>exact</b> join, where the person's look comes from that frame itself, or a <b>locked character</b>, where the face stays put but the opening frame is only close. It cannot do both at once.</p>
+         <div class="card">
+-          <label class="f">Project folder for the new clip</label><input type="text" id="k_project" placeholder="MyFilm">
++          <label class="f">Project folder for the new clip</label><input type="text" id="k_project" placeholder="S01E01_ep1">
+           <label class="f">Clip to carry on from</label>
+           <div class="rowbtns" style="margin-top:0"><button class="btn small ghost" id="k_load">Load clips from Flow</button></div>
+           <select id="k_asset" style="margin-top:10px"></select>
+@@ -291,7 +291,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Voice</h2>
+         <p class="lede">Record narration for free, at any length. <b>Google AI Studio</b> gives you the same voices Flow uses and takes a delivery note; <b data-place="local_engine">macOS voice</b> speaks with a voice installed on <span data-place="computer">this Mac</span> and needs no key. Neither spends credits.</p>
+         <div class="card">
+-          <label class="f">Project folder</label><input type="text" id="n_project" placeholder="MyFilm">
++          <label class="f">Project folder</label><input type="text" id="n_project" placeholder="S01E01_ep1">
+           <label class="f">Line to speak</label><textarea id="n_text" style="min-height:100px" placeholder="Sometimes the obstacles in your life aren't there to block you…"></textarea>
+           <label class="f">Voice engine</label><div class="seg" data-seg="n_engine"></div>
+           <div class="phrase" id="n_engineNote"></div>
+@@ -318,7 +318,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Restyle</h2>
+         <p class="lede">Change an existing clip without reshooting it: relight it, change the weather or time of day, remove or restyle something. Flow shows no price before an edit, and a 4-second clip cost 20 credits when measured.</p>
+         <div class="card">
+-          <label class="f">Project folder for the result</label><input type="text" id="e_project" placeholder="MyFilm">
++          <label class="f">Project folder for the result</label><input type="text" id="e_project" placeholder="S01E01_ep1">
+           <label class="f">Clip to change</label>
+           <div class="rowbtns" style="margin-top:0"><button class="btn small ghost" id="e_load">Load clips from Flow</button></div>
+           <select id="e_asset" style="margin-top:10px"></select>
+@@ -334,7 +334,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Cut <small>free · local</small></h2>
+         <p class="lede">Join a project's clips in order, keep their own sound, and lay music and narration over the top. If the narration runs longer than the footage, the last frame is held so nothing is cut off.</p>
+         <div class="card">
+-          <label class="f">Project folder</label><input type="text" id="c_project" placeholder="MyFilm">
++          <label class="f">Project folder</label><input type="text" id="c_project" placeholder="S01E01_ep1">
+           <label class="f">Video clips, in play order</label>
+           <div id="c_clips" class="cliplist"></div>
+           <div class="rowbtns" style="margin-top:8px">
+@@ -398,7 +398,7 @@ audio{width:100%;margin-top:8px;filter:invert(1) hue-rotate(180deg)}
+         <h2>Library</h2>
+         <p class="lede">Everything already in the open Flow project. Download anything without regenerating it — the 1080p and 2K upscales are free.</p>
+         <div class="card">
+-          <label class="f">Save into project folder</label><input type="text" id="l_project" placeholder="MyFilm">
++          <label class="f">Save into project folder</label><input type="text" id="l_project" placeholder="S01E01_ep1">
+           <div class="rowbtns"><button class="btn small" id="l_load">Load library</button><button class="btn small" id="l_dl" disabled>Download selected</button><button class="btn small ghost" id="l_dlhd" disabled>…in 1080p / 2K</button><button class="btn small ghost" id="l_trash" disabled style="border-color:var(--bad);color:var(--bad)">Move to Flow's Trash</button></div>
+           <p class="empty" style="margin-top:6px">This removes things from your Flow project, not from <span data-place="computer">this Mac</span> — your downloaded files stay put. Flow keeps them in its Trash, where you can restore them.</p>
+           <div class="lib" id="l_list"></div>
+@@ -453,14 +453,14 @@ const VIDEO_COST = { "Omni 1.1 Flash": { "360p": { 4: 4, 6: 5, 8: 6, 10: 7 }, "7
+ const blank = () => ({ prompt: "", technique: "", chain: false, match: false, first: null, last: null, refs: [] });
+ const DEFAULTS = {
+   tab: "cast",
+-  frames: { project: "MyFilm", aspect: "16:9", variants: 1, engine: "exact", scenes: [blank()] },
+-  shots: { project: "MyFilm", model: "Omni 1.1 Flash", aspect: "16:9", duration: 8, resolution: "720p", variants: 1, quality: "original", max: 25, scenes: [blank()] },
+-  narrate: { project: "MyFilm", engine: "gemini", geminiVoice: "Charon", macVoice: "Zoe (Premium)", text: "", style: "" },
+-  cut: { project: "MyFilm", music: null, voiceover: null, hold: true, clips: [] },
++  frames: { project: "S01E01_ep1", aspect: "16:9", variants: 1, engine: "exact", scenes: [blank()] },
++  shots: { project: "S01E01_ep1", model: "Veo 3.1 - Lite", aspect: "16:9", duration: 8, resolution: "720p", variants: 1, quality: "original", max: 25, scenes: [blank()] },
++  narrate: { project: "S01E01_ep1", engine: "gemini", geminiVoice: "Charon", macVoice: "Zoe (Premium)", text: "", style: "" },
++  cut: { project: "S01E01_ep1", music: null, voiceover: null, hold: true, clips: [] },
+   captions: { video: null, style: "bold", position: "bottom", size: 100, colors: {}, text: "" },
+ };
+-const S = Object.assign(structuredClone(DEFAULTS), JSON.parse(localStorage.getItem("flow-studio-v2") || "{}"));
+-const save = () => localStorage.setItem("flow-studio-v2", JSON.stringify(S));
++const S = Object.assign(structuredClone(DEFAULTS), JSON.parse(localStorage.getItem("flow-studio-v3-subhan") || "{}"));
++const save = () => localStorage.setItem("flow-studio-v3-subhan", JSON.stringify(S));
+ let TECH = [], VOICES = { gemini: [], mac: [] }, CAST = [], LIB = [], GAL = [], castImage = null, pickTarget = null, busy = false;
+ 
+ /* ---------- tabs ---------- */
+@@ -742,7 +742,7 @@ $("#e_go").onclick = async () => {
+   if (!asset) return toast("Load and pick a clip first.", true);
+   if (!change) return toast("Describe what to change.", true);
+   if (!confirm("Flow gives no price before an edit. A 4-second clip cost 20 credits when measured. Continue?")) return;
+-  try { await api("edit", { project: $("#e_project").value.trim() || "MyFilm", asset, prompt: change, acknowledge_cost: true }); $("#e_info").textContent = "Queued — watch the Monitor."; poll(); }
++  try { await api("edit", { project: $("#e_project").value.trim() || "S01E01_ep1", asset, prompt: change, acknowledge_cost: true }); $("#e_info").textContent = "Queued — watch the Monitor."; poll(); }
+   catch (err) { $("#e_info").textContent = err.message; toast(err.message, true); }
+ };
+ 
+@@ -764,7 +764,7 @@ $("#k_go").onclick = async () => {
+   const cast = $("#k_cast").value.trim();
+   try {
+     await api("continue_shot", {
+-      project: $("#k_project").value.trim() || "MyFilm",
++      project: $("#k_project").value.trim() || "S01E01_ep1",
+       from_asset: asset,
+       prompt,
+       mode,
+@@ -821,7 +821,7 @@ $("#c_go").onclick = async () => {
+   if (!guard()) return;
+   const b = $("#c_go"); b.disabled = true; b.textContent = "Cutting…";
+   try {
+-    const out = await api("assemble", { project: $("#c_project").value.trim() || "MyFilm", clips: S.cut.clips?.length ? S.cut.clips.map((c) => c.path) : undefined, music: S.cut.music?.path, voiceover: S.cut.voiceover?.path, music_volume: +$("#c_vol").value / 100, clip_volume: +$("#c_clipvol").value / 100, hold_last_frame: $("#c_hold").checked, output_name: "final" });
++    const out = await api("assemble", { project: $("#c_project").value.trim() || "S01E01_ep1", clips: S.cut.clips?.length ? S.cut.clips.map((c) => c.path) : undefined, music: S.cut.music?.path, voiceover: S.cut.voiceover?.path, music_volume: +$("#c_vol").value / 100, clip_volume: +$("#c_clipvol").value / 100, hold_last_frame: $("#c_hold").checked, output_name: "final" });
+     $("#c_out").innerHTML = `<video controls playsinline src="${media(out.output)}&t=${Date.now()}" style="width:100%;border-radius:12px;background:#000"></video>
+       <p class="empty" style="margin-top:8px">${out.clips.length} clip(s) · ${out.duration.toFixed(1)}s${out.held_last_frame ? ` · last frame held ${out.held_last_frame}s for the narration` : ""}<br>${esc(out.output)}</p>
+       <div class="rowbtns"><button type="button" class="btn small" data-capthis="${esc(out.output)}">Add captions to this film</button></div>`;
+@@ -998,7 +998,7 @@ function renderLib() {
+   $("#l_dl").disabled = $("#l_dlhd").disabled = $("#l_trash").disabled = !chosen.size;
+ }
+ $("#l_list").addEventListener("click", (e) => { const b = e.target.closest("button[data-n]"); if (!b) return; const n = +b.dataset.n; chosen.has(n) ? chosen.delete(n) : chosen.add(n); renderLib(); });
+-const dl = (quality) => async () => { if (!guard()) return; toast("Downloading…"); try { const out = await api("download", { project: $("#l_project").value.trim() || "MyFilm", assets: [...chosen].map((n) => LIB[n].name), quality }); toast(`Saved ${out.files.length} file(s)`); loadGallery(); } catch (err) { toast(err.message, true); } };
++const dl = (quality) => async () => { if (!guard()) return; toast("Downloading…"); try { const out = await api("download", { project: $("#l_project").value.trim() || "S01E01_ep1", assets: [...chosen].map((n) => LIB[n].name), quality }); toast(`Saved ${out.files.length} file(s)`); loadGallery(); } catch (err) { toast(err.message, true); } };
+ $("#l_dl").onclick = dl("original"); $("#l_dlhd").onclick = dl("upscaled");
+ $("#l_trash").onclick = async () => {
+   if (!guard()) return;

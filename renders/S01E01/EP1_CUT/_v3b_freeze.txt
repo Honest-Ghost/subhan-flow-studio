@@ -1,0 +1,9 @@
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 33.96	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 3.16
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 37.92	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 2.16
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 109.44	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.32
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 111.52	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.36
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 116.12	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.32
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 282.48	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.48
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 282.96	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.32
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 465	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 0.4
+[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_start: 489.6	[Parsed_freezedetect_0 @ 000001ec8f80aec0] lavfi.freezedetect.freeze_duration: 2.36

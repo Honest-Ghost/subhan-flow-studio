@@ -1,0 +1,10 @@
+{
+ "_note": "Word windows from local whisper large-v3-turbo (flow_transcribe, hi). Rough: whisper stretches words over pauses, so confirm onsets by waveform. 2E2's repeat after 7.46 s is a whisper hallucination (zero-length words) and is ignored.",
+ "2E1": {"clip": "clips/2E1_v002.mp4", "speaker": "Subhan", "ref": "refs/VOICE_SUBHAN_REF_USER_V002.wav", "ex": 0.8, "cfg": 0.3, "seed": 11,
+         "text": "वाल्व का ऐटिट्यूड प्रॉब्लम है।", "start": 0.02, "end": 4.90},
+ "2E2": {"clip": "clips/2E2_v002.mp4", "speaker": "Samreen", "ref": "refs/VOICE_SAMREEN_REF_VEENA_VINAYA_V001.wav", "ex": 0.6, "cfg": 0.4, "seed": 7,
+         "text": "नहीं। वाल्व के इंजीनियर का प्रॉब्लम है।", "start": 0.46, "end": 7.00,
+         "sub_windows": [["नहीं।", 0.46, 2.00], ["वाल्व के इंजीनियर का प्रॉब्लम है।", 2.00, 7.00]]},
+ "1E":  {"clip": "clips/1E_v002.mp4", "speaker": "Rehan", "ref": "refs/VOICE_REHAN_REF_USER_V001.wav", "ex": 0.5, "cfg": 0.5, "seed": 7,
+         "text": "मर्द है तो सामने आ।", "start": 0.00, "end": 2.84}
+}

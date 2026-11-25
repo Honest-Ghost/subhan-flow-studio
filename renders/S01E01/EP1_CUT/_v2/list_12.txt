@@ -1,0 +1,7 @@
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_40_8A.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_41_8C1.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_42_8E.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_43_8F3.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_44_8H.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_45_8K1.mp4'
+file 'D:/Subhan The Ghost Returns/SUBHAN_CLAUDE_CODE_STARTER/renders/S01E01/EP1_CUT/_v2/v_46_8L.mp4'

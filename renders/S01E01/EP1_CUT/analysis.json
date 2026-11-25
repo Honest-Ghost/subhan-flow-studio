@@ -1,0 +1,922 @@
+{
+ "01_1X2": {
+  "file": "01_1X2_NEW_NO_SPEECH.mp4",
+  "shot": "1X2",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "02_1A": {
+  "file": "02_1A_NO_SPEECH.mp4",
+  "shot": "1A",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "03_1C": {
+  "file": "03_1C_NO_SPEECH.mp4",
+  "shot": "1C",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "04_1E": {
+  "file": "04_1E_NEW_HINDI.mp4",
+  "shot": "1E",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.0,
+    0.74
+   ],
+   [
+    1.4,
+    2.16
+   ],
+   [
+    2.92,
+    3.82
+   ],
+   [
+    5.3,
+    8.02
+   ]
+  ]
+ },
+ "05_1F": {
+  "file": "05_1F_NO_SPEECH.mp4",
+  "shot": "1F",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "06_CARD_7YRS": {
+  "file": "06_CARD_7YRS_CARD.mp4",
+  "shot": "CARD_7YRS",
+  "tag": "CARD",
+  "dur": 3.8,
+  "speech": []
+ },
+ "07_2D": {
+  "file": "07_2D_HINDI_FLAG.mp4",
+  "shot": "2D",
+  "tag": "HINDI_FLAG",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.08,
+    4.86
+   ]
+  ]
+ },
+ "08_2E1": {
+  "file": "08_2E1_HINDI_OK.mp4",
+  "shot": "2E1",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.36,
+    0.94
+   ],
+   [
+    3.98,
+    4.96
+   ]
+  ]
+ },
+ "09_2E2": {
+  "file": "09_2E2_HINDI_FLAG.mp4",
+  "shot": "2E2",
+  "tag": "HINDI_FLAG",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.46,
+    0.92
+   ],
+   [
+    3.56,
+    5.1
+   ]
+  ]
+ },
+ "10_2F": {
+  "file": "10_2F_HINDI_OK.mp4",
+  "shot": "2F",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.08,
+    6.5
+   ]
+  ]
+ },
+ "11_2G": {
+  "file": "11_2G_HINDI_OK.mp4",
+  "shot": "2G",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    2.68,
+    3.98
+   ]
+  ]
+ },
+ "12_CARD_4YRS": {
+  "file": "12_CARD_4YRS_CARD.mp4",
+  "shot": "CARD_4YRS",
+  "tag": "CARD",
+  "dur": 3.8,
+  "speech": []
+ },
+ "13_3A2": {
+  "file": "13_3A2_HINDI_OK.mp4",
+  "shot": "3A2",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.1,
+    2.22
+   ]
+  ]
+ },
+ "14_3B": {
+  "file": "14_3B_NO_SPEECH.mp4",
+  "shot": "3B",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "15_3D": {
+  "file": "15_3D_NEW_NO_SPEECH.mp4",
+  "shot": "3D",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "16_3F": {
+  "file": "16_3F_NO_SPEECH.mp4",
+  "shot": "3F",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "17_4A": {
+  "file": "17_4A_NEW_HINDI.mp4",
+  "shot": "4A",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.4,
+    1.52
+   ],
+   [
+    3.62,
+    4.64
+   ]
+  ]
+ },
+ "18_4B": {
+  "file": "18_4B_HINDI_FLAG.mp4",
+  "shot": "4B",
+  "tag": "HINDI_FLAG",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.08,
+    3.14
+   ]
+  ]
+ },
+ "19_4C": {
+  "file": "19_4C_NO_SPEECH.mp4",
+  "shot": "4C",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "20_PK2": {
+  "file": "20_PK2_NEW_NO_SPEECH.mp4",
+  "shot": "PK2",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "21_4D": {
+  "file": "21_4D_NO_SPEECH.mp4",
+  "shot": "4D",
+  "tag": "NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "22_4F1": {
+  "file": "22_4F1_NEW_HINDI.mp4",
+  "shot": "4F1",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.98,
+    1.98
+   ]
+  ]
+ },
+ "23_4G": {
+  "file": "23_4G_NEW_HINDI.mp4",
+  "shot": "4G",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.02,
+    1.38
+   ],
+   [
+    2.26,
+    3.82
+   ]
+  ]
+ },
+ "24_CARD_4AGO": {
+  "file": "24_CARD_4AGO_CARD.mp4",
+  "shot": "CARD_4AGO",
+  "tag": "CARD",
+  "dur": 3.8,
+  "speech": []
+ },
+ "25_5A3": {
+  "file": "25_5A3_NEW_NO_SPEECH.mp4",
+  "shot": "5A3",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "26_PK3": {
+  "file": "26_PK3_NEW_NO_SPEECH.mp4",
+  "shot": "PK3",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "27_5B1": {
+  "file": "27_5B1_HINDI_OK.mp4",
+  "shot": "5B1",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.12,
+    0.88
+   ],
+   [
+    1.98,
+    3.26
+   ],
+   [
+    4.28,
+    5.02
+   ]
+  ]
+ },
+ "28_5C2": {
+  "file": "28_5C2_HINDI_OK.mp4",
+  "shot": "5C2",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.72,
+    1.36
+   ],
+   [
+    2.1,
+    4.34
+   ],
+   [
+    7.46,
+    7.98
+   ]
+  ]
+ },
+ "29_5C3": {
+  "file": "29_5C3_NEW_HINDI.mp4",
+  "shot": "5C3",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.36,
+    2.04
+   ],
+   [
+    2.88,
+    4.72
+   ],
+   [
+    6.78,
+    7.36
+   ]
+  ]
+ },
+ "30_5F": {
+  "file": "30_5F_NEW_HINDI.mp4",
+  "shot": "5F",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.08,
+    0.58
+   ],
+   [
+    1.76,
+    3.64
+   ]
+  ]
+ },
+ "31_5G2": {
+  "file": "31_5G2_NEW_HINDI.mp4",
+  "shot": "5G2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.2,
+    0.56
+   ],
+   [
+    1.18,
+    1.56
+   ],
+   [
+    2.84,
+    4.92
+   ],
+   [
+    5.92,
+    6.4
+   ]
+  ]
+ },
+ "32_5I1": {
+  "file": "32_5I1_NEW_HINDI.mp4",
+  "shot": "5I1",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.6,
+    0.88
+   ],
+   [
+    2.88,
+    3.26
+   ],
+   [
+    4.62,
+    5.08
+   ],
+   [
+    6.04,
+    7.12
+   ]
+  ]
+ },
+ "33_5I3": {
+  "file": "33_5I3_NEW_HINDI.mp4",
+  "shot": "5I3",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.74,
+    1.6
+   ],
+   [
+    3.08,
+    3.38
+   ]
+  ]
+ },
+ "34_7C": {
+  "file": "34_7C_NEW_HINDI.mp4",
+  "shot": "7C",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.12,
+    0.66
+   ],
+   [
+    1.2,
+    2.42
+   ],
+   [
+    4.08,
+    4.64
+   ],
+   [
+    5.88,
+    6.18
+   ]
+  ]
+ },
+ "35_7C0": {
+  "file": "35_7C0_NEW_NO_SPEECH.mp4",
+  "shot": "7C0",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 1.88,
+  "speech": []
+ },
+ "36_7E1": {
+  "file": "36_7E1_NEW_HINDI.mp4",
+  "shot": "7E1",
+  "tag": "NEW_HINDI",
+  "dur": 5.62,
+  "speech": [
+   [
+    3.2,
+    3.46
+   ]
+  ]
+ },
+ "37_7E2": {
+  "file": "37_7E2_NEW_HINDI.mp4",
+  "shot": "7E2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.04,
+    2.92
+   ],
+   [
+    3.64,
+    4.02
+   ],
+   [
+    5.24,
+    7.46
+   ]
+  ]
+ },
+ "38_CARD_WEEKS": {
+  "file": "38_CARD_WEEKS_CARD.mp4",
+  "shot": "CARD_WEEKS",
+  "tag": "CARD",
+  "dur": 3.8,
+  "speech": []
+ },
+ "39_8A": {
+  "file": "39_8A_NEW_NO_SPEECH.mp4",
+  "shot": "8A",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "40_PK4R": {
+  "file": "40_PK4R_NEW_NO_SPEECH.mp4",
+  "shot": "PK4R",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "41_8C1R": {
+  "file": "41_8C1R_NEW_HINDI.mp4",
+  "shot": "8C1R",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.06,
+    2.4
+   ],
+   [
+    3.54,
+    4.08
+   ],
+   [
+    6.12,
+    7.02
+   ]
+  ]
+ },
+ "42_8C2": {
+  "file": "42_8C2_NEW_NO_SPEECH.mp4",
+  "shot": "8C2",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "43_8E": {
+  "file": "43_8E_HINDI_OK.mp4",
+  "shot": "8E",
+  "tag": "HINDI_OK",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.88,
+    2.88
+   ]
+  ]
+ },
+ "44_8F3": {
+  "file": "44_8F3_HINDI_FLAG.mp4",
+  "shot": "8F3",
+  "tag": "HINDI_FLAG",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.16,
+    0.92
+   ],
+   [
+    2.68,
+    4.2
+   ],
+   [
+    5.2,
+    6.38
+   ]
+  ]
+ },
+ "45_8H1": {
+  "file": "45_8H1_NEW_NO_SPEECH.mp4",
+  "shot": "8H1",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "46_8H2": {
+  "file": "46_8H2_NEW_HINDI.mp4",
+  "shot": "8H2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.0,
+    0.48
+   ],
+   [
+    1.02,
+    1.96
+   ],
+   [
+    4.86,
+    6.26
+   ]
+  ]
+ },
+ "47_8H3": {
+  "file": "47_8H3_NEW_NO_SPEECH.mp4",
+  "shot": "8H3",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "48_8J2": {
+  "file": "48_8J2_NEW_HINDI.mp4",
+  "shot": "8J2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.08,
+    0.76
+   ],
+   [
+    1.64,
+    2.42
+   ],
+   [
+    4.02,
+    4.94
+   ]
+  ]
+ },
+ "49_8K1R2": {
+  "file": "49_8K1R2_NEW_HINDI.mp4",
+  "shot": "8K1R2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.72,
+    1.18
+   ],
+   [
+    3.1,
+    3.58
+   ],
+   [
+    5.66,
+    7.4
+   ]
+  ]
+ },
+ "50_8L": {
+  "file": "50_8L_NEW_HINDI.mp4",
+  "shot": "8L",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.2,
+    1.34
+   ],
+   [
+    2.26,
+    2.7
+   ]
+  ]
+ },
+ "51_CARD_MORNING": {
+  "file": "51_CARD_MORNING_CARD.mp4",
+  "shot": "CARD_MORNING",
+  "tag": "CARD",
+  "dur": 3.8,
+  "speech": []
+ },
+ "52_PK5": {
+  "file": "52_PK5_NEW_NO_SPEECH.mp4",
+  "shot": "PK5",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "53_9A": {
+  "file": "53_9A_HINDI_FLAG.mp4",
+  "shot": "9A",
+  "tag": "HINDI_FLAG",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.04,
+    1.1
+   ],
+   [
+    1.62,
+    3.46
+   ],
+   [
+    4.34,
+    4.68
+   ],
+   [
+    5.24,
+    7.78
+   ]
+  ]
+ },
+ "54_9C1": {
+  "file": "54_9C1_NEW_HINDI.mp4",
+  "shot": "9C1",
+  "tag": "NEW_HINDI",
+  "dur": 5.12,
+  "speech": [
+   [
+    0.06,
+    2.48
+   ],
+   [
+    3.22,
+    4.7
+   ]
+  ]
+ },
+ "55_9C2": {
+  "file": "55_9C2_NEW_HINDI.mp4",
+  "shot": "9C2",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    1.36,
+    1.7
+   ],
+   [
+    2.44,
+    4.1
+   ],
+   [
+    5.34,
+    8.02
+   ]
+  ]
+ },
+ "56_9C3": {
+  "file": "56_9C3_NEW_HINDI.mp4",
+  "shot": "9C3",
+  "tag": "NEW_HINDI",
+  "dur": 1.93,
+  "speech": [
+   [
+    1.14,
+    1.64
+   ]
+  ]
+ },
+ "57_9C4": {
+  "file": "57_9C4_NEW_HINDI.mp4",
+  "shot": "9C4",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.04,
+    0.7
+   ],
+   [
+    1.76,
+    3.12
+   ],
+   [
+    4.6,
+    6.36
+   ]
+  ]
+ },
+ "58_9C5a": {
+  "file": "58_9C5a_NEW_NO_SPEECH.mp4",
+  "shot": "9C5a",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 1.83,
+  "speech": []
+ },
+ "59_PK6": {
+  "file": "59_PK6_NEW_NO_SPEECH.mp4",
+  "shot": "PK6",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "60_PK7": {
+  "file": "60_PK7_NEW_NO_SPEECH.mp4",
+  "shot": "PK7",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "61_10S1": {
+  "file": "61_10S1_NEW_HINDI.mp4",
+  "shot": "10S1",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.44,
+    0.98
+   ],
+   [
+    1.88,
+    3.68
+   ],
+   [
+    4.5,
+    5.6
+   ],
+   [
+    6.42,
+    7.04
+   ]
+  ]
+ },
+ "62_10U1R": {
+  "file": "62_10U1R_NEW_HINDI.mp4",
+  "shot": "10U1R",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.92,
+    2.36
+   ],
+   [
+    4.18,
+    4.78
+   ],
+   [
+    6.56,
+    7.12
+   ]
+  ]
+ },
+ "63_10U2R": {
+  "file": "63_10U2R_NEW_HINDI.mp4",
+  "shot": "10U2R",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    0.6,
+    2.44
+   ],
+   [
+    3.14,
+    5.76
+   ],
+   [
+    6.54,
+    7.04
+   ]
+  ]
+ },
+ "64_10U3Z": {
+  "file": "64_10U3Z_NEW_HINDI.mp4",
+  "shot": "10U3Z",
+  "tag": "NEW_HINDI",
+  "dur": 5.42,
+  "speech": [
+   [
+    0.1,
+    4.6
+   ]
+  ]
+ },
+ "65_10SA2": {
+  "file": "65_10SA2_NEW_NO_SPEECH.mp4",
+  "shot": "10SA2",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "66_10SB3": {
+  "file": "66_10SB3_NEW_NO_SPEECH.mp4",
+  "shot": "10SB3",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ },
+ "67_10S4R": {
+  "file": "67_10S4R_NEW_HINDI.mp4",
+  "shot": "10S4R",
+  "tag": "NEW_HINDI",
+  "dur": 7.93,
+  "speech": [
+   [
+    1.06,
+    3.44
+   ],
+   [
+    6.1,
+    7.7
+   ]
+  ]
+ },
+ "68_SAD11": {
+  "file": "68_SAD11_NEW_NO_SPEECH.mp4",
+  "shot": "SAD11",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 11.79,
+  "speech": []
+ },
+ "69_SAD6": {
+  "file": "69_SAD6_NEW_NO_SPEECH.mp4",
+  "shot": "SAD6",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 15.71,
+  "speech": []
+ },
+ "70_SAD10": {
+  "file": "70_SAD10_NEW_NO_SPEECH.mp4",
+  "shot": "SAD10",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 15.71,
+  "speech": []
+ },
+ "71_SAD7R": {
+  "file": "71_SAD7R_NEW_NO_SPEECH.mp4",
+  "shot": "SAD7R",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 11.79,
+  "speech": []
+ },
+ "72_SAD8": {
+  "file": "72_SAD8_NEW_NO_SPEECH.mp4",
+  "shot": "SAD8",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 15.71,
+  "speech": []
+ },
+ "73_SAD9": {
+  "file": "73_SAD9_NEW_NO_SPEECH.mp4",
+  "shot": "SAD9",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 15.71,
+  "speech": []
+ },
+ "74_12B": {
+  "file": "74_12B_NEW_NO_SPEECH.mp4",
+  "shot": "12B",
+  "tag": "NEW_NO_SPEECH",
+  "dur": 7.93,
+  "speech": []
+ }
+}

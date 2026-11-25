@@ -1,0 +1,6 @@
+# Python 3.11-3.13 recommended. 3.14 works for these but has no wheels for praat-parselmouth / pyworld (pitch flattening).
+numpy
+opencv-python
+pillow
+librosa
+soundfile

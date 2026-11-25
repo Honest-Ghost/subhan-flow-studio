@@ -1,0 +1,47 @@
+# Secrets / local state (NEVER commit)
+.env
+.env.*
+!.env.example
+token
+*.token
+gemini-key.txt
+chrome-profile/
+.flow-mcp*/
+*.pem
+*.key
+cookies*
+**/Cookies
+**/Login Data
+.claude/settings.local.json
+.mcp.json
+
+# Build / deps
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large media and rights-restricted audio (transfer by bundle, not git)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.ogg
+*.opus
+*.m4a
+*.onnx
+renders/**/*.png
+renders/**/*.jpg
+renders/**/*.jpeg
+renders/Trash/
+assets/music/
+assets/voice_tests/
+assets/audio/
+docs/EP1_SLAP_REVIEW/
+docs/EP1_TEXT_REVIEW/
+_sy.wav
+_t.wav
+*.log
