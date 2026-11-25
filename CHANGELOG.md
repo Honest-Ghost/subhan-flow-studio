@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-11-26 — External workflow review folded in
+- New docs/EXTERNAL_WORKFLOW_REVIEW.md, docs/ANTIGRAVITY_MASTER_PROMPT.md; AGENTS.md sections 14-15 (craft rules, new-episode gates); checklist J; skill updated.
+
 ## 2026-11-26 — Flow Studio packaged (repeatable workflow, GitHub-ready)
 - Added AGENTS.md, docs/WORKFLOW_CHECKLISTS.md, docs/SETUP_NEW_PC.md, skill `.claude/skills/subhan-episode-workflow`, README.md, .gitignore, .env.example, requirements.txt.
 - Vendored `flow-mcp/` source with UPSTREAM.md and LOCAL_PATCHES.diff; added config/characters.json, tools/start_flow_studio.cmd (accounts A-D), tools/fetch_face_models.ps1, tools/make_media_bundle.ps1.

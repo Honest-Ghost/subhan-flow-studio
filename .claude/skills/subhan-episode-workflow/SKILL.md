@@ -28,5 +28,14 @@ Follow this skill step by step. The full rules are in `AGENTS.md`; the tick-box 
 11. **Switch account.** Owner starts the Studio for that letter and signs in by hand, says "switched to account X". Then `flow_status`, log the balance under a new ledger section, copy `config/characters.json` to that home, recreate the 12 characters from `characters/` with the same names and voices (free), continue from the next unmade shot with the same local first frames.
 12. **Finish.** Update the ledger, `PROGRESS.md`, `CHANGELOG.md`, `docs/EPx_VN_NOTES.md`. Commit and push (no secrets: `git status` first).
 
+## Craft rules (from the external workflow review, `docs/EXTERNAL_WORKFLOW_REVIEW.md`; full text AGENTS.md section 14-15)
+- New episode gates in order: outline approval -> storyboard + animatic (stills cut to timing/music) -> shot list + credit budget -> ONE test clip -> small batches -> cut v001 -> docs. STOP for the owner at each of the first three gates.
+- Clip prompt = the exact approved still prompt + `MOVEMENT:` (exactly ONE camera move: push in tension, pull back isolation, handheld chaos, locked off dread, lateral track walk-and-talk, orbit peak) + `PERFORMANCE:` + Devanagari line + timing plan. Never rewrite the still prompt. Stills use PICTURE + 3-layer FRAMING + EYELINES.
+- Say wanted results positively (mouth closed, looking off-frame left) as well as keeping the mandatory negative line.
+- Calm shots on Veo Lite; fights/falls/crowds: ask first and test once on Fast. Put action in the middle of the 8 s; trim 0.3-0.5 s at both ends.
+- Lip-sync/speaker fail: cut away (hand, object, listener, wide) before a held still.
+- Edit: failing clip = approved still held with slow scale; cut on the emotional moment, not the beat; vary cut length; logic check each cut; "what can go?" pass; nothing after the emotional ending; at least 3 music pieces, one needle drop; one grade over the whole timeline; watch once for logic, once muted, once on a phone.
+- New character/look: geometry method (clause per feature, ONE most identifying feature stated twice, age three ways, only approved face in the reference slot, grey background, face gate before use).
+
 ## New PC
 Follow `docs/SETUP_NEW_PC.md` (Node, Python 3.11-3.13, ffmpeg, `pip install -r requirements.txt`, `tools\fetch_face_models.ps1`, `tools\start_flow_studio.cmd A`, sign in by hand, `claude mcp add flow ...`).

@@ -64,6 +64,15 @@ Replace `S01E01`/`EP1` with the episode you work on. `PORT`/`HOME` = the account
 - [ ] Characters: copy `config/characters.json` into the account home if missing; recreate the 12 Flow characters from `characters/` (names + voice presets from `docs/ACCOUNT_B_SWITCH_GUIDE.md`).
 - [ ] Re-use local first frames. Continue at the next un-made shot.
 
+## J. New episode gates (Ep2 onward)
+- [ ] J1 Outline: one-page shot outline from `docs/STORY/` (read only), 5-6 min. STOP: owner approves.
+- [ ] J2 Storyboard + animatic: free stills (geometry rule for new looks, face gate, culture check) cut to timing/music; skipped shots deleted; one-line MOVEMENT note each. STOP: owner approves.
+- [ ] J3 Shot list + budget: JSON with `still_prompt`, `movement` (exactly one), `performance`, Devanagari line, still file, model per shot (Lite; fights/falls/crowds ask and test once on Fast), estimate, cap, account. STOP: owner sets the cap.
+- [ ] J4 ONE test clip through checklists C, D, E. Report. Continue only if it passes.
+- [ ] J5 Batches (C, D, E each time), failure ladder (re-roll once, cut-away B-roll, single speaker + reaction, held still).
+- [ ] J6 Cut v001 (F): trim 0.3-0.5 s at both ends of each clip, cut on emotion not beat, vary cut length, logic check every cut, "what can go?" pass, nothing after the emotional ending, 3+ music pieces with one needle drop, one grade on the whole timeline, same aspect ratio; watch once for logic, once muted, once on a phone.
+- [ ] J7 Docs (I) and report. Never lock or overwrite.
+
 ## I. Session end
 - [ ] Ledger has before/after for every batch.
 - [ ] `PROGRESS.md`, `CHANGELOG.md` and episode notes updated.

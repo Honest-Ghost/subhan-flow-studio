@@ -90,5 +90,27 @@ Steps (full guide `docs/ACCOUNT_B_SWITCH_GUIDE.md`):
 ## 12. Review gate per clip (all must pass)
 face (all visible) · cultural marks · who-speaks · transcript · speed/singing · bleed · watermark untouched · continuity with neighbours · file copied + logged. Verdict recorded as APPROVED / FALLBACK(flag) / REJECTED with reason.
 
+## 14. Craft rules added from the external workflow review (2026-11-26; details `docs/EXTERNAL_WORKFLOW_REVIEW.md`)
+1. **Animatic before video.** For every new episode: approved stills laid on a timeline against the planned music and timing (ffmpeg/our builder). Gaps = shots to make; shots you skip = delete from the shot list. Only that list is the shopping list for credits. One-line movement note per shot.
+2. **Prompt blocks.** Still prompt: PICTURE (style, imagery, camera and composition, timing and lighting, film and effects, render, extras) + FRAMING (3 layers: foreground, subject, separated background) + EYELINES (who looks where; nobody looks at the lens unless intended). Clip prompt = the exact approved still prompt + `MOVEMENT:` (exactly ONE move: push in = rising tension, pull back = isolation/aftermath, handheld = chaos/fight, locked off = dread, lateral track = walk-and-talk, orbit = emotional peak) + `PERFORMANCE:` (what face and body do) + the Devanagari line + timing plan. Never rewrite the still prompt.
+3. **Positive steering.** Constraints are also stated as wanted results (`mouth closed, jaw set`; `looking off-frame left`; `unlined forehead`). The mandatory negative line stays; when a banned thing still appears, rewrite positively instead of piling on more "no".
+4. **Model per shot.** Calm shots (sit, stand, talk, walk, landscape) = Veo 3.1 Lite. Fights, falls, running, crowds = ask the owner, run ONE Fast test (20 credits) first. Never switch models silently.
+5. **Plan for trimmed ends.** Clips are 8 s: put the action and line in the middle; trim 0.3-0.5 s from both ends of every clip in the cut (artefacts live there).
+6. **Lip-sync or speaker fails:** cut away for that line (hand, object, listener, wide) before using a held still. Never hold on bad lips.
+7. **Edit.** Failing clip = its approved still held with a slow scale-up on the right beat. Cut on the emotional moment, not the beat. Vary cut length: opening 3-5 s, building 2-3 s, action 0.5-1.5 s, emotional peak 4-8 s held, ending long. Check the logic of every cut (could this physically follow that?). Run a "what can go?" pass: duplicate shots, scenes without a turn, explanations of what is already understood, everything after the emotional ending.
+8. **Music.** At least three different pieces per episode (opening, emotional centre, ending); one needle drop (music cut to silence at the key moment) once, twice at most; audition music under the picture; watch once with sound off. Songs: private edit only.
+9. **Final pass.** One grade on the whole timeline (not per clip), same aspect ratio on every shot, watched once for logic, once muted, once on a phone. Export to `renders/.../EPx_vN.mp4`.
+10. **New character or look (geometry method).** From an approved reference or real photo, write one short clause each for forehead, eyebrows, eyes, widest and narrowest face point, jaw, nose, ears, mouth/facial hair, hairline and hair. Pick ONE most identifying feature and state it twice. State age three ways (number, physical evidence, upper bound). Reference slot holds only the approved face image, never a film still. Flat grey background, deep focus, no text. One sheet per era or state (e.g. masked or rebuilt face). Run the face gate on it before any shot uses it, then add the lock text to `config/characters.json` with a new look key. Do not edit locked looks.
+
+## 15. New episode flow (Ep2 onward), gates in order
+1. **Setup** (SETUP_NEW_PC if needed), read AGENTS.md, checklists, skill, docs, `PROGRESS.md`, ledger. Hard rules in force.
+2. **Outline approval GATE.** Read the episode in `docs/STORY/` (read only). Write a one-page shot outline (beats, locations, speakers, song slots, length 5-6 min). STOP for the owner's approval.
+3. **Storyboard and animatic GATE.** Free stills for key shots (geometry rule, face gate, culture check), cut to timing/music. STOP for approval.
+4. **Shot list and credit budget GATE.** `FLOW_QUEUE`-style JSON (still_prompt, movement, performance, Devanagari line, still file), model per shot, cost estimate, cap, which account. STOP for the owner's cap.
+5. **One test clip.** Generate ONE clip, run the full review gate (checklist E), report. Proceed only if it passes.
+6. **Batches.** Small batches with balance before/after, reconcile after each, review each clip, one re-roll rule, failure ladder.
+7. **Cut v001.** New version, animatic order, trims, mix, cards, music rules, final pass; notes file.
+8. **Update docs.** Ledger, PROGRESS, CHANGELOG, notes, manifest; commit and push. Report to the owner; wait for review feedback; never lock or overwrite.
+
 ## 13. When unsure
 Stop and ask the owner with a short question and a recommendation. Cheap = free (stills, edits, checks). Expensive = any generation.

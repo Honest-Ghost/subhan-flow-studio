@@ -170,3 +170,6 @@ After Flow lock tests: Phase D storyboards (Phase C bibles done v0.1) (character
 - Flow Studio source vendored in `flow-mcp/` (upstream GTAI-1/flow-mcp @84b548f + local patches in `LOCAL_PATCHES.diff`); `config/characters.json` = lock text; `tools/start_flow_studio.cmd A|B|C|D`, `fetch_face_models.ps1`, `make_media_bundle.ps1`; `flowb.py` and `reconcile_flow.py` made portable (no hard-coded user paths).
 - Secret audit: no credentials, emails or tokens in project text; Flow token/Chrome profiles live only in `~/.flow-mcp*` and are git-ignored. Media, songs, voice samples, face models excluded from git.
 - No Flow credits spent. Story docs untouched (snapshot of `docs/STORY` as of this date is in git; the story thread owns later edits).
+
+## 2026-11-26 External workflow review
+- Reviewed a YouTuber's AI-film toolkit (Drive folder). Adopted ideas are in `AGENTS.md` sections 14-15, `docs/WORKFLOW_CHECKLISTS.md` section J, the skill; details and rejections in `docs/EXTERNAL_WORKFLOW_REVIEW.md`. Final Antigravity master prompt: `docs/ANTIGRAVITY_MASTER_PROMPT.md`.
