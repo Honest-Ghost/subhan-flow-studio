@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-02 — Desi director lessons, draft tier, character sheet plan
+- Reviewed third-party `desi-superhero-director` (clean; installed as reference skill for Claude Code and Antigravity). New `docs/DESI_DIRECTOR_LESSONS.md`.
+- AGENTS.md sections 16-17 and skill: default draft = Omni 1.2 Flash, 360p, 15 s (20 credits); upscale only after owner approval via `flow_download quality=upscaled`. Verified live in Flow (3-15 s slider; cost table in AGENTS.md 16; 1.1 Flash/Veo Fast/Quality leave Dec 5).
+- flow-mcp: found that upstream GTAI-1/flow-mcp 770e001 already supports Omni 1.2 Flash and the 3-15 s Length slider. Vendored `flow-mcp/` updated to upstream (src identical; only cosmetic Studio defaults kept in `LOCAL_PATCHES.diff`, default shot = Omni 1.2 Flash 360p 15 s). Live `~/flow-mcp` still runs an older base with an equivalent small patch (rebuilt, untested end to end). Probe script: `tools/flow_map_length_probe.mjs`.
+- New `docs/CHARACTER_SHEET_PLAN.md` (plan only, no generation, about 82 free images, about 21 credits for 3 proof clips, awaiting go).
+
 ## 2026-11-26 — External workflow review folded in
 - New docs/EXTERNAL_WORKFLOW_REVIEW.md, docs/ANTIGRAVITY_MASTER_PROMPT.md; AGENTS.md sections 14-15 (craft rules, new-episode gates); checklist J; skill updated.
 

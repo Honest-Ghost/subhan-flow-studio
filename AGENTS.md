@@ -114,3 +114,16 @@ face (all visible) · cultural marks · who-speaks · transcript · speed/singin
 
 ## 13. When unsure
 Stop and ask the owner with a short question and a recommendation. Cheap = free (stills, edits, checks). Expensive = any generation.
+
+## 16. Draft tier: Omni 1.2 Flash 360p 15 s first, upscale ONLY after approval (owner decision 2026-12-02)
+- **Default video model for drafts and tests: `model: "Omni 1.2 Flash"`, `resolution: "360p"`, `duration: 15`.** Verified live in Flow (owner screenshot + CDP probe, 2026-12-02): model menu = Omni 1.2 Flash, Omni 1.1 Flash (**"Leaving Dec 5"**), Veo 3.1 Lite, Veo 3.1 Fast (**"Leaving Dec 5"**), Veo 3.1 Quality (**"Leaving Dec 5"**). After 5 Dec only Omni 1.2 Flash and Veo 3.1 Lite remain: do not plan on Fast/Quality/1.1.
+- Omni 1.2 Flash length is a **slider, 3 to 15 s in whole seconds**, 360p or 720p. Upstream flow-mcp (GTAI-1, commit 770e001, 2026-11-21) already drives the slider (`duration` any integer 3-15, throws if the slider misses). The vendored copy in `flow-mcp/` is now identical to upstream `src/`. The live install `C:\Users\Irfan\flow-mcp` carries an equivalent small local patch (2026-12-02); **restart the Flow MCP/Studio so it loads. The first paid run is the end-to-end test.**
+- 360p cost x1 (measured live): 3 s=3, 4=4, 5=5, 6=6, 7=7, 8=8, 9=9, 10=10, 11=12, 12=14, 13=16, 14=18, **15=20 credits**. Always set `max_credits` to the quote you expect (20 for a 15 s draft). 720p costs more; check the quote first.
+- Generate with `download_quality: "original"` (default). **Never upscale at generation time.**
+- Review the 360p draft (frame sheet, face gate on every visible face, culture check, who-speaks, bleed check) and log the verdict.
+- **Upscale only after the owner has seen and approved that clip**: `flow_download` with `quality: "upscaled"` (1080p, free per the tool, no regeneration), that clip only, saved as `..._UP_vN.mp4`. Re-rendering at 720p costs credits: ask first.
+- Omni drafts are for motion, framing and face-hold checks. Dialogue shots needing a character voice and final quality still follow sections 2-5 (Veo 3.1 Lite) unless the owner approves an Omni draft as final; say which in the shot log.
+- Character sheets and stills cost 0 credits: do all of them before any draft clip (`docs/CHARACTER_SHEET_PLAN.md`).
+
+## 17. Reference skill: desi-superhero-director (borrow craft, not genre)
+Read `docs/DESI_DIRECTOR_LESSONS.md` before planning a sheet or clip. Its 12 rules (questions with defaults, Director + Critic pass before generation, sheets before video, mannequin costumes, identity lock lines, draft then finalize, frame-sheet QA, hiding AI weaknesses) apply here. Its comedy/wordless mandate and Seedance/Higgsfield specifics do not. Project rules win on any conflict. Season 1 is the 26 Nov 5-episode rewrite: no DC/Marvel names in prompts or on screen.

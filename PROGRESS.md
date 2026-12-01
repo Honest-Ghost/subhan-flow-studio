@@ -1,7 +1,11 @@
 # PROGRESS — SUBHAN: THE GHOST RETURNS
 
 **Current phase:** Phase C bibles v0.1 written (`docs/bible/`). B3 complete pending review. All 8 screenplays approved (Ep2–6 and the bibles approved 2026-11-17). Character refs confirmed AI-generated; clean plates done; Flow lock kit ready for manual load.
-**Last updated:** 2026-11-18
+**Last updated:** 2026-12-02
+
+## 2026-12-02 UPDATE
+- Done: desi-director lessons doc, AGENTS.md sections 16-17 (draft tier: Omni 1.2 Flash 360p 15 s = 20 credits, upscale only after approval; flow-mcp patched for the 3-15 s Length slider, untested end to end), skill updated, `docs/CHARACTER_SHEET_PLAN.md` written. **Nothing generated, no credits spent.**
+- Waiting on the owner: answers to the 4 questions at the end of the sheet plan, then a go for the free sheet batch.
 
 ## CHECKPOINT (2026-11-18 ~10:30 PM IST): account A = 98 credits, queue empty
 All finished clips on disk; verdicts in `docs/EP1_CLIP_MANIFEST.md`; account-B pack at `D:\Subhan The Ghost Returns\ACCOUNT_B_PACK\` (stills, characters, Hindi prompts, queue, voice table, characters.json, checklist). Next: the user switches to account B (README in the pack), then tier 1: 7E1, 7E2, 8H (new still ready), 8K1.

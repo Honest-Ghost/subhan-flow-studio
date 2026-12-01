@@ -37,5 +37,10 @@ Follow this skill step by step. The full rules are in `AGENTS.md`; the tick-box 
 - Edit: failing clip = approved still held with slow scale; cut on the emotional moment, not the beat; vary cut length; logic check each cut; "what can go?" pass; nothing after the emotional ending; at least 3 music pieces, one needle drop; one grade over the whole timeline; watch once for logic, once muted, once on a phone.
 - New character/look: geometry method (clause per feature, ONE most identifying feature stated twice, age three ways, only approved face in the reference slot, grey background, face gate before use).
 
+## Draft tier (owner decision 2026-12-02; AGENTS.md section 16)
+- Default for drafts/tests: `flow_generate` with `model: "Omni 1.2 Flash"`, `resolution: "360p"`, `duration: 15`, `download_quality: "original"`, `max_credits: 20` (15 s at 360p = 20 credits; 10 s = 10). Length is a 3-15 s slider; flow-mcp was patched for it, restart the Flow MCP/Studio first. Omni 1.1 Flash, Veo Fast and Veo Quality are marked "Leaving Dec 5" in Flow.
+- Never upscale before approval. After the owner approves a draft: `flow_download` with `quality: "upscaled"` (free 1080p) for that clip only.
+- Characters first: sheets and stills are free; follow `docs/CHARACTER_SHEET_PLAN.md`. Craft rules from the reference skill: `docs/DESI_DIRECTOR_LESSONS.md` (Critic pass before generating, identity-lock lines, frame-sheet QA).
+
 ## New PC
 Follow `docs/SETUP_NEW_PC.md` (Node, Python 3.11-3.13, ffmpeg, `pip install -r requirements.txt`, `tools\fetch_face_models.ps1`, `tools\start_flow_studio.cmd A`, sign in by hand, `claude mcp add flow ...`).
