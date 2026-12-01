@@ -107,3 +107,11 @@ v11 breakup re-shoots on A: 10S3R, 10S4R, 10U1, 10U2, 10U3 = 50; slap attempt 1 
 
 ### EP1 FINAL (2026-11-26)
 Ep1 FINAL = v14 locked. Ep1 spend on account A since the account switch: 1,050 -> 820 = 230 credits (breakup/slap re-shoots and takes, v13 opening/scooty/ending, v14 scooty). Account B: 17 left. (Before that, Ep1 and all earlier work were on B and the first account: B started at 647 on 2026-11-19.) Balances now: A 820, B 17.
+
+### 2026-12-02 Ep2 pre-production start (Account A, after `flow-mcp-subhan` Studio restart)
+- **Active Studio:** Account A (`http://127.0.0.1:8787`, `~/.flow-mcp`, CDP `9333`), project `8a108534-5f05-46b0-9cc2-bae5e92ee1fe` ("Subhan: The Ghost Return"), plan `PRO`.
+- **Exact balance reading (`flow_status` & `flowb.py status`, 2026-12-02 ~03:01 IST):** **870 credits** (composer: `Video · 360p · 15s crop_16_9 x1`). *(Note: +50 credits vs 820 logged on 2026-11-26, likely refund/credit adjustment; no new generations run today.)*
+- **Gate 1 free image batches (`S01E02_sheets_b1`, `S01E02_sheets_b2`, `S01E02_sheets_b3`, `S01E02_sheets_loc`):** 18 free Nano Banana 2 stills generated (`credits: 0` each: 11 character/costume/prop sheets + 7 location stills, plus 1 local Daadi reference crop `source_crop_ammi_front.png`; zero paid credits deducted).
+- **Post-Gate 1 balance reading (`flow_status detailed=true`, 2026-12-02 ~03:57 IST):** **870 credits** (0 spent).
+- **Existing Flow characters in Account A (`flow_characters`):** `SIDDIQUI`, `SHERA`, `AMMI`, `SAMREEN`, `SUBHAN_COLLEGE`, `SUBHAN`, `REHAN`, `REHAN_PAST`, `SAMREEN_COLLEGE`.
+- **Episode 2 credit estimate (not yet approved):** 24 clips × 20 credits (Omni 1.2 Flash, 360p, 15 s) = **480 credits** first pass (stop at ~60 left on Account A -> ~810 spendable on A before switching). No video generation until owner sets the cap.

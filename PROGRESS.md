@@ -1,9 +1,14 @@
 # PROGRESS — SUBHAN: THE GHOST RETURNS
 
-**Current phase:** Phase C bibles v0.1 written (`docs/bible/`). B3 complete pending review. All 8 screenplays approved (Ep2–6 and the bibles approved 2026-11-17). Character refs confirmed AI-generated; clean plates done; Flow lock kit ready for manual load.
-**Last updated:** 2026-12-02
+**Current phase:** **Season 1 Episode 2 ("The Ledge") — Gate 1 Complete (awaiting owner approval of sheets; 0 paid credits spent).** EP1 FINAL (`EP1_v14`, `renders/S01E01/FINAL/`) is locked read-only.
+**Last updated:** 2026-12-02 (Ep2 setup + Gate 1)
 
-## 2026-12-02 UPDATE
+## 2026-12-02 UPDATE (Ep2 Pre-Production & Gate 1)
+- **Step 0 & Step 1 complete:** Ordered reads done (`AGENTS.md`, `STORY`, `bible/`, `characters/`, `music/`). Active Studio (`8787`, Account A, `~/.flow-mcp`) switched from `C:\Users\Irfan\flow-mcp` to `Honest-Ghost/flow-mcp-subhan` (`C:\Users\Irfan\flow-mcp-subhan`, built via `npm run build` / `tsc`), MCP config updated in `.gemini/config/mcp_config.json` and `.claude.json` (reload `flow` MCP server in Antigravity before video runs to expose all 22 schemas). `docs/TOOLS_INSTALLED.md` and `docs/FLOW_ACCOUNT_LEDGER.md` updated. Account A balance verified at **870 credits** (pre- and post-Gate 1).
+- **Gate 1 Character, Prop, and Location Sheets complete (0 credits spent):** Critic-approved plan (`docs/EP2_SHEET_PLAN.md`) executed via 4 free Nano Banana 2 batches (11 character/costume/prop sheets + 7 location stills = 18 free images; zero paid video credits spent). All visible faces passed `tools/face_gate.py` / `face_score.py` and visual checks (`renders/characters_v2/`, `renders/locations_v2/`, `renders/S01E02/checks/face_gates/`). Appended 9 new Ep2 look keys to `config/characters.json` (mirrored to `~/.flow-mcp/characters.json`).
+- **STOP — Waiting on owner (Gate 1):** Review & approve Gate 1 sheets + overview contact sheets, reload Antigravity `flow` MCP server, and confirm `EP02_THE_LEDGE.md` Daadi age typo (`67` vs `EP01_WAADA`/`CHARACTER_BIBLE` `~70`) before starting Gate 2 (24-clip Outline).
+
+## 2026-12-02 EARLIER UPDATE
 - Done: desi-director lessons doc, AGENTS.md sections 16-17 (draft tier: Omni 1.2 Flash 360p 15 s = 20 credits, upscale only after approval; flow-mcp patched for the 3-15 s Length slider, untested end to end), skill updated, `docs/CHARACTER_SHEET_PLAN.md` written. **Nothing generated, no credits spent.**
 - Waiting on the owner: answers to the 4 questions at the end of the sheet plan, then a go for the free sheet batch.
 

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-02 — Flow MCP fork switch & Ep2 ("The Ledge") Gate 1 sheets (0 credits)
+- Switched MCP config (`.gemini/config/mcp_config.json`, `.claude.json`) and Studio daemon (`127.0.0.1:8787`, Account A, 870 credits) to `Honest-Ghost/flow-mcp-subhan` (`C:\Users\Irfan\flow-mcp-subhan`, built `dist/index.js` + `dist/studio.js`, 22 MCP tools). Updated `docs/TOOLS_INSTALLED.md` and `docs/FLOW_ACCOUNT_LEDGER.md`.
+- Authored & Critic-approved `docs/EP2_SHEET_PLAN.md` and generated all Gate 1 Ep2 sheets at 0 paid credits: 11 character/costume/prop sheets (`renders/characters_v2/`: Samreen 30 & 27, Subhan 27, Daadi w/ tasbih & left-forearm bandage, Rehan 34 kurta + 31 kurta + 31 unhooded hoodie, Ramesh ~60 portrait & full-body, Ghost faceless mannequin, Silver ring on chain) + 7 location stills (`renders/locations_v2/`: Terrace A/B, Construction Site, Stairs A/B, Kitchen, Samreen Room).
+- Ran `tools/face_gate.py` / `face_score.py` on all visible faces (`renders/S01E02/checks/face_gates/`), added 9 Ep2 look keys to `config/characters.json` (mirrored to `~/.flow-mcp/characters.json`), updated `docs/ASSET_MANIFEST.md`, and stopped at Gate 1 for owner approval.
+
 ## 2026-12-02 — Desi director lessons, draft tier, character sheet plan
 - Reviewed third-party `desi-superhero-director` (clean; installed as reference skill for Claude Code and Antigravity). New `docs/DESI_DIRECTOR_LESSONS.md`.
 - AGENTS.md sections 16-17 and skill: default draft = Omni 1.2 Flash, 360p, 15 s (20 credits); upscale only after owner approval via `flow_download quality=upscaled`. Verified live in Flow (3-15 s slider; cost table in AGENTS.md 16; 1.1 Flash/Veo Fast/Quality leave Dec 5).
