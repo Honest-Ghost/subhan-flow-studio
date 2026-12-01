@@ -114,3 +114,8 @@
 
 ## 2026-11-26: EP1 FINAL
 - EP1_v14 locked as renders/S01E01/FINAL/EP1_FINAL.mp4 (read-only, SHA-256 recorded). CLAUDE.md rule 13 added.
+
+## 2026-12-01
+- Story: Season 1 rewrite v3 proposal (docs/STORY). Details in docs/STORY/CHANGELOG.md.
+
+- 2026-12-02: added docs/ANTIGRAVITY_MASTER_PROMPT_S1_EP2.md (setup plus Ep2 gates, Omni 360p 15 s drafts); AGENTS.md section 17 now points to the 1 Dec rewrite v3.

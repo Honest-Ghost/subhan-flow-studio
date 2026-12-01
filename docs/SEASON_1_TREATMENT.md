@@ -1,3 +1,5 @@
+> **SUPERSEDED in part 2026-12-01: the Season 1 structure now lives in docs/STORY/S1_REVISED_OUTLINE_20261201.md. Copy before this note: docs/STORY/_archive_pre_rewrite_20261201/SEASON_1_TREATMENT_before_1dec.md.**
+
 # SUBHAN: THE GHOST RETURNS — Season 1 Treatment
 
 **Version:** v0.1 (Phase B2, for review) · **Date:** 2026-11-17

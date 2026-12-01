@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-01 by S1_REVISED_OUTLINE_20261201.md.**
+
 # SEASON 1 (REVISED) – outline for approval (2026-11-26)
 Status: PROPOSAL ONLY. Nothing in the locked story files was changed (all pre-rewrite files are copied to `docs/STORY/_archive_pre_rewrite_20261125/`, nothing deleted). Ep1 = FINAL, untouched.
 

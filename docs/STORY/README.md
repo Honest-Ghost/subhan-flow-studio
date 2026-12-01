@@ -36,3 +36,12 @@ The main characters are Muslim. No namaste/joined palms, bindi, tilak, sindoor, 
 
 ## Daadi (user, 2026-11-19)
 Ammi is now Samreen's DAADI (grandmother, about 70, dialysis patient). Spoken: अम्मी -> दादी, आंटी -> दादी. Samreen's parents are not mentioned (backstory TBD).
+
+## Season 1 rewrite v3 (2026-12-01, user): PROPOSAL pending approval
+Current structure: `S1_REVISED_OUTLINE_20261201.md`. New draft episodes: `EP02_NIKAH.md`, `EP03_PINJRA.md`, `EP04_PANDRAHVI_MANZIL.md` (15 s clips). Old `EP02_GIRNA` to `EP08_SAATH` and the 25 Nov outline are marked SUPERSEDED (copies in `_archive_pre_rewrite_20261201/`). Ep1 (EP1_v14 final) untouched. Clip length from now on: about 15 s.
+
+**Update 2026-12-01 PM (user answers):** timeline now 2026 (Rehan's nikah in 2025; secret nikah Dec 2026). Files: `S1_REVISED_OUTLINE_20261201.md`, `EP02_BHOOT.md`, `EP03_NIKAH.md`, `EP04_PINJRA.md`, `EP05_PANDRAHVI_MANZIL.md` (the first 2019-timeline drafts moved to `_archive_pre_rewrite_20261201/draft_v1_2019_timeline/`). Old EP05_CHEHRA is superseded.
+
+**Update 2026-12-01 late (user: show violence, restore dropped beats, 5-6 episodes, English titles):** current files are `S1_REVISED_OUTLINE_20261201.md`, `VIOLENCE_AND_PROMPT_STYLE.md`, `EP02_THE_LEDGE.md`, `EP03_THE_GHOST.md`, `EP04_SECRET_VOWS.md`, `EP05_THE_HOSTAGE.md`, `EP06_FIFTEENTH_FLOOR.md` (all PROPOSAL). The Bhoot/Nikah/Pinjra/Pandrahvi drafts are archived in `_archive_pre_rewrite_20261201/draft_v2_short_4ep/`.
+
+**Update 2026-12-02 (director review):** files now: `DIRECTOR_REVIEW_S1.md`, `S1_REVISED_OUTLINE_20261201.md`, `VIOLENCE_AND_PROMPT_STYLE.md`, `EP02_THE_LEDGE.md`, `EP03_THE_GHOST.md`, `EP04_THE_TRUTH.md`, `EP05_THE_HOSTAGE.md`, `EP06_FIFTEENTH_FLOOR.md` (all PROPOSAL). Older drafts in `_archive_pre_rewrite_20261201/`.

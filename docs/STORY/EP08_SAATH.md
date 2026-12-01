@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-01 by the Season 1 rewrite v3 (see S1_REVISED_OUTLINE_20261201.md). Kept for reference; do not generate from this file. Pre-rewrite copy in _archive_pre_rewrite_20261201/.**
+
 # EP08 · "SAATH" (Together)
 
 > **LOCKED: change only on explicit user instruction.** Every shot list, clip and edit derives from this file. If a clip or edit must deviate, ask the user first. Changes are logged at the bottom and in `docs/STORY/CHANGELOG.md`.
