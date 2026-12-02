@@ -1,9 +1,14 @@
 # PROGRESS — SUBHAN: THE GHOST RETURNS
 
-**Current phase:** **Season 1 Episode 2 ("The Ledge") — Gate 1 Complete (awaiting owner approval of sheets; 0 paid credits spent).** EP1 FINAL (`EP1_v14`, `renders/S01E01/FINAL/`) is locked read-only.
-**Last updated:** 2026-12-02 (Ep2 setup + Gate 1)
+**Current phase:** **Season 1 Episode 2 ("The Ledge") — Gate 2 Complete (awaiting owner approval of Outline; 0 paid credits spent).** EP1 FINAL (`EP1_v14`, `renders/S01E01/FINAL/`) is locked read-only.
+**Last updated:** 2026-12-02 (~12:10 IST, Ep2 Gate 2 Outline)
 
-## 2026-12-02 UPDATE (Ep2 Pre-Production & Gate 1)
+## 2026-12-02 UPDATE (Ep2 Gate 2 — One-Page Shot Outline)
+- **Gate 1 Approved by owner ("go ahead"); 0 paid credits spent (Account A untouched at 870 credits).**
+- **Gate 2 Shot Outline written & Critic-audited (`docs/EP02_OUTLINE.md`, v3):** Covered all 24 clips (`docs/STORY/EP02_THE_LEDGE.md` + `EP03_THE_GHOST.md` setups), locked locations/looks, L/C/R geography axis, 4-piece Music Map + 0.7 s Clip 16 needle drop, `"Phiki Chai"` edit-only Clip 3 cue, Ghost rear/shadow rules (suppressing collar ring in Clip 7), and Omni 3–15 s slider tuning (`301 s` raw -> `~4:55` cut, `371 cr` draft pass vs `491 cr` w/ Veo 3.1 Lite dialogue pass). Passed independent hostile Critic re-audit (`6976a9e3`, `APPROVE WITH FIXES` — all 5 fixes applied in v3).
+- **STOP — Waiting on owner (Gate 2):** Approve `docs/EP02_OUTLINE.md` + confirm Daadi age (`~70` vs `67`), Clips 12–14/19 small safety blocking/line choices, Clip 10 Hinglish SMS exception, and slider-tuned budget (`371 cr`) before Gate 3 Storyboard + Animatic (free stills). Also ensure Antigravity's `flow` MCP server is reloaded before video gates.
+
+## 2026-12-02 EARLIER (Ep2 Pre-Production & Gate 1)
 - **Step 0 & Step 1 complete:** Ordered reads done (`AGENTS.md`, `STORY`, `bible/`, `characters/`, `music/`). Active Studio (`8787`, Account A, `~/.flow-mcp`) switched from `C:\Users\Irfan\flow-mcp` to `Honest-Ghost/flow-mcp-subhan` (`C:\Users\Irfan\flow-mcp-subhan`, built via `npm run build` / `tsc`), MCP config updated in `.gemini/config/mcp_config.json` and `.claude.json` (reload `flow` MCP server in Antigravity before video runs to expose all 22 schemas). `docs/TOOLS_INSTALLED.md` and `docs/FLOW_ACCOUNT_LEDGER.md` updated. Account A balance verified at **870 credits** (pre- and post-Gate 1).
 - **Gate 1 Character, Prop, and Location Sheets complete (0 credits spent):** Critic-approved plan (`docs/EP2_SHEET_PLAN.md`) executed via 4 free Nano Banana 2 batches (11 character/costume/prop sheets + 7 location stills = 18 free images; zero paid video credits spent). All visible faces passed `tools/face_gate.py` / `face_score.py` and visual checks (`renders/characters_v2/`, `renders/locations_v2/`, `renders/S01E02/checks/face_gates/`). Appended 9 new Ep2 look keys to `config/characters.json` (mirrored to `~/.flow-mcp/characters.json`).
 - **STOP — Waiting on owner (Gate 1):** Review & approve Gate 1 sheets + overview contact sheets, reload Antigravity `flow` MCP server, and confirm `EP02_THE_LEDGE.md` Daadi age typo (`67` vs `EP01_WAADA`/`CHARACTER_BIBLE` `~70`) before starting Gate 2 (24-clip Outline).

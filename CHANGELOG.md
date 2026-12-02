@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-02 — Ep2 ("The Ledge") Gate 2 One-Page Shot Outline (0 credits)
+- Authored `docs/EP02_OUTLINE.md` (24 clips mapped 1:1 to `docs/STORY/EP02_THE_LEDGE.md` + `EP03_THE_GHOST.md` setups: L/C/R geography axis, 4-piece Music Map + 0.7 s Clip 16 needle drop, `"Phiki Chai"` edit-only Clip 3 cue, Ghost rear/shadow staging with Clip 7 collar-ring suppression, Omni 3–15 s slider tuning = 301 s raw / `371 cr` draft budget vs `491 cr` w/ Veo 3.1 Lite dialogue pass).
+- Ran two independent hostile Critic audits (`d4fd13ad`, `6976a9e3`), resolving all Gate 2 geography, plate-matching, lip-swap, theme-overlap, and duration-math fixes (`CRITIC SIGN-OFF: APPROVE WITH FIXES` — all 5 fixes applied in v3). Stopped at Gate 2 for owner approval; 0 paid credits spent.
+
 ## 2026-12-02 — Flow MCP fork switch & Ep2 ("The Ledge") Gate 1 sheets (0 credits)
 - Switched MCP config (`.gemini/config/mcp_config.json`, `.claude.json`) and Studio daemon (`127.0.0.1:8787`, Account A, 870 credits) to `Honest-Ghost/flow-mcp-subhan` (`C:\Users\Irfan\flow-mcp-subhan`, built `dist/index.js` + `dist/studio.js`, 22 MCP tools). Updated `docs/TOOLS_INSTALLED.md` and `docs/FLOW_ACCOUNT_LEDGER.md`.
 - Authored & Critic-approved `docs/EP2_SHEET_PLAN.md` and generated all Gate 1 Ep2 sheets at 0 paid credits: 11 character/costume/prop sheets (`renders/characters_v2/`: Samreen 30 & 27, Subhan 27, Daadi w/ tasbih & left-forearm bandage, Rehan 34 kurta + 31 kurta + 31 unhooded hoodie, Ramesh ~60 portrait & full-body, Ghost faceless mannequin, Silver ring on chain) + 7 location stills (`renders/locations_v2/`: Terrace A/B, Construction Site, Stairs A/B, Kitchen, Samreen Room).
